@@ -36,7 +36,7 @@ def group_students(students):
     # Creating dictionary using defaultdict
     dept_students = defaultdict(list)
 
-    # Grouping students according to their departments
+    # Grouping students according to departments
     for student in students:
         dept = student["department"]
         dept_students[dept].append(student)
