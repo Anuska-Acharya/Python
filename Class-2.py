@@ -62,5 +62,5 @@ def analyze_data(languages):
         print(lang, ":", round(percentage, 2), "%")
 
 
-# Calling the function
+# Calling function
 analyze_data(languages)
