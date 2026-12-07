@@ -31,5 +31,8 @@ def calculate_grade(average):
     else:
         return "F"
 #Function to display academic performance of all students
-
-
+for student in students:
+    total=sum(student["marks"].values())
+    average=total/len(student["marks"])
+    grade=calculate_grade(average)
+    print(\f"Name: {student['name']}, Roll No: {student['roll-no']}, Department: {student['department']}, Total Marks: {total}, Average Marks: {average:.2f}, Grade: {grade}")
