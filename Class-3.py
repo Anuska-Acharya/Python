@@ -1,3 +1,18 @@
+"""
+Q. No. 3: Group Student Records According to Departments
+Question:
+Develop a Python program to group student records according to their respective academic
+departments using the defaultdict class from the collections module.
+Consider a dataset containing student names, roll numbers, and department names.
+The program should:
+1. Store student information as a list of dictionaries.
+2. Group students according to their departments.
+3. Use defaultdict(list) to automatically create department groups.
+4. Display all students belonging to each department.
+5. Count the total number of students in each department.
+6. Identify the department having the highest number of students.
+Concepts: defaultdict, dictionaries, lists, loops, and data grouping
+"""
 
 # Import defaultdict from collections module
 from collections import defaultdict
