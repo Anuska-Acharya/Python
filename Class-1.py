@@ -34,5 +34,54 @@ def calculate_grade(average):
 for student in students:
     total=sum(student["marks"].values())
     average=total/len(student["marks"])
-    grade=calculate_grade(average)
-    print(\f"Name: {student['name']}, Roll No: {student['roll-no']}, Department: {student['department']}, Total Marks: {total}, Average Marks: {average:.2f}, Grade: {grade}")
+   student["total"]=total
+   student["average"]=average   
+   student["grade"]=calculate_grade(average)
+#Finding the student with the highest average marks
+topper = students[0]
+
+for student in students:
+    if student["average"] > topper["average"]:
+        topper = student
+
+
+# Calculate overall class average
+
+class_total = 0
+
+for student in students:
+    class_total += student["average"]
+
+class_average = class_total / len(students)
+
+
+# User-defined function to display student performance
+
+def display_performance(students):
+
+    print("\n========== STUDENT PERFORMANCE ==========")
+
+    for student in students:
+
+        print("\nName:", student["name"])
+        print("Roll Number:", student["roll-no"])
+        print("Department:", student["department"])
+        print("Marks:", student["marks"])
+        print("Total Marks:", student["total"])
+        print("Average Marks:", round(student["average"], 2))
+        print("Grade:", student["grade"])
+
+
+# Display all student records
+
+display_performance(students)
+
+
+# Display topper and class average
+
+print("\n========== CLASS SUMMARY ==========")
+
+print("Topper:", topper["name"])
+print("Highest Average:", round(topper["average"], 2))
+
+print("Overall Class Average:", round(class_average, 2))
